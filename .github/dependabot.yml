@@ -1,0 +1,15 @@
+# Weekly version updates for the Poetry project. Minor and patch bumps are
+# grouped into one PR; major bumps get their own PRs so they can be reviewed
+# separately. Security updates are unaffected: they still open as soon as an
+# alert appears.
+version: 2
+
+updates:
+  - package-ecosystem: pip  # covers Poetry (pyproject.toml + poetry.lock)
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
